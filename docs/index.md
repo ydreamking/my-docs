@@ -16,3 +16,5 @@
 - [API参考](api.md)
 
 本页面用于验证GitHub Actions自动部署。
+
+> 自动部署验证成功：本次修改已通过 GitHub Actions 重新构建并发布。
